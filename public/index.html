@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QA Extension Probe</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <img src="/icon.svg" alt="" width="32" height="32" />
+    <h1>QA Extension Probe</h1>
+    <span class="badge">QA</span>
+    <button id="rerun" type="button">Run again</button>
+  </header>
+
+  <section class="card">
+    <h2>1. Connection to PPM Express</h2>
+    <ol id="steps" class="steps"></ol>
+  </section>
+
+  <section class="card">
+    <h2>2. Context from the host</h2>
+    <pre id="context" class="muted">Waiting for the connection…</pre>
+  </section>
+
+  <section class="card">
+    <h2>3. Projects <span id="projects-meta" class="muted small"></span></h2>
+    <div id="projects" class="muted">Waiting for the access token…</div>
+  </section>
+
+  <section class="card">
+    <h2>4. Build</h2>
+    <dl id="build" class="kv"></dl>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
